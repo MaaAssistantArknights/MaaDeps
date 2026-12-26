@@ -27,7 +27,10 @@
       "platform": "linux | osx",
       "features": ["webgpu"]
     },
-    "maa-fastdeploy",
+    {
+      "name": "maa-fastdeploy",
+      "platform": "!android"
+    },
     {
       "name": "ncnn",
       "platform": "android"
